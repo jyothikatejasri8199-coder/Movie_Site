@@ -2,7 +2,7 @@ import React,{useState,useEffect} from 'react';
 import "./App.css";
 import MovieCard from "./components/MovieCard";
 import MovieModal from "./components/MovieModal";
-import mockMovies from "./data/mockMovies";
+import mockMovies from "./Data/mockMovies";
 import Header from "./components/Header";
 const MOVIES_INITIAL = 20;
 const MOVIES_PER_LOAD = 10;
